@@ -1,0 +1,8 @@
+# compiled files
+*.exe
+*.out
+cafe
+*.o
+
+# generated at runtime
+bills.txt
